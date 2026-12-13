@@ -1,6 +1,6 @@
 {
 	"name": "frameflow-asset-library",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"private": true,
 	"type": "module",
 	"description": "FrameFlow Asset Library & Download Center: acceptance tests for the CodeIgniter Library API (backend/), the JS SDK, asset schema and processing workers.",
